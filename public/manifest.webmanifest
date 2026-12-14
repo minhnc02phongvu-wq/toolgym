@@ -1,0 +1,11 @@
+{
+  "name": "Tool Gym — Trợ lý Tập luyện Thông minh",
+  "short_name": "Tool Gym",
+  "description": "Ứng dụng quản lý giáo án, nhật ký tập luyện, phục hồi cơ bắp và thống kê sức mạnh ngoại tuyến.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "lang": "vi",
+  "icons": []
+}
